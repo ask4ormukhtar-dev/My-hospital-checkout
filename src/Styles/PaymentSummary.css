@@ -1,0 +1,80 @@
+.summary-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+  border-top: 5px solid #16a34a;
+  height: fit-content;
+}
+
+.summary-title {
+  margin-top: 0;
+  font-size: 1.1rem;
+  color: #166534;
+  margin-bottom: 20px;
+}
+
+.pricing-ledger {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ledger-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.ledger-row.subsidy {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.ledger-divider {
+  border: 0;
+  border-top: 1px solid #f1f5f9;
+  margin: 10px 0;
+}
+
+.ledger-row.total-payable {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.naira-highlight {
+  color: #16a34a;
+}
+
+.payment-action-btn {
+  width: 100%;
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.2s;
+}
+
+.payment-action-btn:hover:not(:disabled) {
+  background-color: #15803d;
+}
+
+.payment-action-btn:disabled {
+  background-color: #cbd5e1;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.security-notice {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-top: 20px;
+}
